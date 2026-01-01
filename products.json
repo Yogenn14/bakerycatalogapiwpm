@@ -1,0 +1,174 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Butter Croissant",
+      "price": 6.5,
+      "category": "Bread",
+      "image": "https://images.unsplash.com/photo-1549903072-7e6e0bedb7fb"
+    },
+    {
+      "id": 2,
+      "name": "Sourdough Bread",
+      "price": 8.0,
+      "category": "Bread",
+      "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec"
+    },
+    {
+      "id": 3,
+      "name": "Whole Wheat Loaf",
+      "price": 7.0,
+      "category": "Bread",
+      "image": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5"
+    },
+    {
+      "id": 4,
+      "name": "Chocolate Danish",
+      "price": 7.5,
+      "category": "Bread",
+      "image": "https://images.unsplash.com/photo-1612197527623-9b09c0f6d4fa"
+    },
+    {
+      "id": 5,
+      "name": "Garlic Bread",
+      "price": 6.0,
+      "category": "Bread",
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+    },
+    {
+      "id": 6,
+      "name": "Baguette",
+      "price": 5.5,
+      "category": "Bread",
+      "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713"
+    },
+
+    {
+      "id": 7,
+      "name": "Chocolate Cake Slice",
+      "price": 9.0,
+      "category": "Cake",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587"
+    },
+    {
+      "id": 8,
+      "name": "Red Velvet Cake",
+      "price": 10.0,
+      "category": "Cake",
+      "image": "https://images.unsplash.com/photo-1614707267537-2c3c9c8c3c9b"
+    },
+    {
+      "id": 9,
+      "name": "Cheesecake Slice",
+      "price": 9.5,
+      "category": "Cake",
+      "image": "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3"
+    },
+    {
+      "id": 10,
+      "name": "Carrot Cake",
+      "price": 8.5,
+      "category": "Cake",
+      "image": "https://images.unsplash.com/photo-1601972599720-bcc9b6b8f6a3"
+    },
+    {
+      "id": 11,
+      "name": "Black Forest Cake",
+      "price": 10.5,
+      "category": "Cake",
+      "image": "https://images.unsplash.com/photo-1605475128023-7a3b5a8f3f98"
+    },
+    {
+      "id": 12,
+      "name": "Lemon Cake",
+      "price": 8.0,
+      "category": "Cake",
+      "image": "https://images.unsplash.com/photo-1599785209707-28c5f3f04b87"
+    },
+    {
+      "id": 13,
+      "name": "Cupcake Set",
+      "price": 12.0,
+      "category": "Cake",
+      "image": "https://images.unsplash.com/photo-1519869325930-281384150729"
+    },
+
+    {
+      "id": 14,
+      "name": "Hot Black Coffee",
+      "price": 4.5,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+    },
+    {
+      "id": 15,
+      "name": "Cappuccino",
+      "price": 6.0,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+    },
+    {
+      "id": 16,
+      "name": "Latte",
+      "price": 6.5,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1521302080370-b3c6f1d4b3a5"
+    },
+    {
+      "id": 17,
+      "name": "Hot Chocolate",
+      "price": 6.0,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348"
+    },
+    {
+      "id": 18,
+      "name": "Iced Coffee",
+      "price": 5.5,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735"
+    },
+    {
+      "id": 19,
+      "name": "Matcha Latte",
+      "price": 7.0,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1525382455947-f319bc05fb34"
+    },
+    {
+      "id": 20,
+      "name": "Fresh Orange Juice",
+      "price": 5.0,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1542444459-db47f9b0c07f"
+    },
+    {
+      "id": 21,
+      "name": "Strawberry Smoothie",
+      "price": 7.5,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371"
+    },
+    {
+      "id": 22,
+      "name": "Milkshake",
+      "price": 8.0,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1577805947697-89e18249d767"
+    },
+    {
+      "id": 23,
+      "name": "Green Tea",
+      "price": 4.0,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1518976024611-488a1b6f4b4d"
+    },
+    {
+      "id": 24,
+      "name": "Herbal Tea",
+      "price": 4.5,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c"
+    }
+  ]
+}
